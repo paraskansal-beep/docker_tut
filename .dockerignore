@@ -1,0 +1,6 @@
+venv/
+.git/
+.gitignore
+.dockerignore
+train_model.py
+laptop-price-predictor.ipynb
